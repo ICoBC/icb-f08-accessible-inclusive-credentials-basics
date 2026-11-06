@@ -1,0 +1,33 @@
+{
+  "course_id": "ICB-F08",
+  "repository": "icb-f08-accessible-inclusive-credentials-basics",
+  "repository_url": "https://github.com/ICoBC/icb-f08-accessible-inclusive-credentials-basics",
+  "title": "Accessible and Inclusive Credentials: the Basics",
+  "subtitle": "Small design choices that decide who can earn, read and use a credential.",
+  "version": "1.0.0",
+  "series": "Foundation",
+  "skill": "Inclusion and accessibility",
+  "level": "1",
+  "level_name": "Contribute",
+  "stage": "K",
+  "stage_name": "Knowledge",
+  "alignment_code": "ICSF-INCL-L1-K",
+  "badge_name": "Accessible and Inclusive Credentials: the Basics (Knowledge, L1)",
+  "hours": "1.5",
+  "language": "en-GB",
+  "licence": "CC BY 4.0",
+  "licensor": "International Council on Badges and Credentials e.V.",
+  "web": "https://academy.icobc.net/courses/icb-f08/",
+  "parts": [
+    "About this course",
+    "Who gets left out and why",
+    "Accessible badge images and pages",
+    "Plain language in criteria",
+    "Inclusive claim and share flows",
+    "Rules and standards",
+    "Assessment and badge",
+    "Sources and further reading"
+  ],
+  "final_questions": 10,
+  "practice_questions": 18
+}
