@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="450" viewBox="0 0 800 450" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>An inclusive claim and share flow</title>
+  <desc>Four steps in a row: email with text link, simple sign-in with help, review and accept, share with choices. Under each step is one inclusive design choice in text.</desc>
+  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
+  <rect x="30" y="80" width="160" height="70" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
+  <text x="110" y="120" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">1  Email</text>
+  <rect x="220" y="80" width="160" height="70" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
+  <text x="300" y="120" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">2  Sign in</text>
+  <rect x="410" y="80" width="160" height="70" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
+  <text x="490" y="120" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">3  Accept</text>
+  <rect x="600" y="80" width="160" height="70" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
+  <text x="680" y="120" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">4  Share</text>
+  <line x1="190" y1="115" x2="220" y2="115" stroke="#02375B" stroke-width="2"/>
+  <line x1="380" y1="115" x2="410" y2="115" stroke="#02375B" stroke-width="2"/>
+  <line x1="570" y1="115" x2="600" y2="115" stroke="#02375B" stroke-width="2"/>
+  <text x="110" y="200" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Text link,</text>
+  <text x="110" y="222" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">clear subject</text>
+  <text x="300" y="200" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Few fields,</text>
+  <text x="300" y="222" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">help contact</text>
+  <text x="490" y="200" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Keyboard use,</text>
+  <text x="490" y="222" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">errors in words</text>
+  <text x="680" y="200" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Link or file,</text>
+  <text x="680" y="222" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">earner decides</text>
+  <text x="400" y="320" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576" text-anchor="middle">Test each step on a phone, with a keyboard and with a screen magnifier</text>
+</svg>

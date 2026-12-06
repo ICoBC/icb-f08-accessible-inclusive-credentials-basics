@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="450" viewBox="0 0 800 450" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>Earner journey with barrier markers</title>
+  <desc>A horizontal journey with four stages: assessment, claim, credential page and share. Each stage has a numbered barrier marker with a short label: 1 timed test with no alternative, 2 claim email with an image-only button, 3 low contrast text and no alternative text, 4 share button reachable only by mouse.</desc>
+  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
+  <line x1="60" y1="150" x2="740" y2="150" stroke="#D8E2E9" stroke-width="2"/>
+  <circle cx="110" cy="150" r="30" fill="#02375B" stroke="#02375B" stroke-width="2"/>
+  <text x="110" y="156" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#FFFFFF" text-anchor="middle">Earner</text>
+  <rect x="190" y="120" width="130" height="60" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
+  <text x="255" y="156" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Assessment</text>
+  <rect x="350" y="120" width="130" height="60" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
+  <text x="415" y="156" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Claim</text>
+  <rect x="510" y="120" width="130" height="60" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
+  <text x="575" y="156" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Credential page</text>
+  <rect x="670" y="120" width="90" height="60" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
+  <text x="715" y="156" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Share</text>
+  <circle cx="255" cy="230" r="16" fill="#F78222" stroke="#02375B" stroke-width="2"/>
+  <text x="255" y="236" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">1</text>
+  <circle cx="415" cy="230" r="16" fill="#F78222" stroke="#02375B" stroke-width="2"/>
+  <text x="415" y="236" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">2</text>
+  <circle cx="575" cy="230" r="16" fill="#F78222" stroke="#02375B" stroke-width="2"/>
+  <text x="575" y="236" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">3</text>
+  <circle cx="715" cy="230" r="16" fill="#F78222" stroke="#02375B" stroke-width="2"/>
+  <text x="715" y="236" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">4</text>
+  <text x="60" y="300" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">1  Timed test with no alternative format</text>
+  <text x="60" y="330" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">2  Claim email with an image-only button</text>
+  <text x="60" y="360" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">3  Low contrast text and no alternative text</text>
+  <text x="60" y="390" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">4  Share button that works only with a mouse</text>
+</svg>

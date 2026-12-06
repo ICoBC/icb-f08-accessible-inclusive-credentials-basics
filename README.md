@@ -4,6 +4,7 @@ email:    info@icobc.net
 version:  1.0.0
 language: en
 narrator: UK English Female
+logo:     images/ICoBC_Logo_Colour.svg
 comment:  A self-paced introduction to the small design choices in badge images, credential pages, criteria, claim flows and EU rules that decide who can earn, read and use a credential.
 @style
 :root { --icobc-navy:#02375B; --icobc-orange:#F78222; --icobc-cyan:#5DCAE7; --icobc-lime:#B1CF37; --icobc-mist:#F1F5F8; --icobc-line:#D8E2E9; --icobc-muted:#4F6576; }
@@ -72,34 +73,7 @@ Barriers affect many people. Some have a permanent disability, such as blindness
 
 The graphic below shows an earner journey with barrier markers. Each marker is numbered and labelled, so you do not need colour to read it.
 
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>Earner journey with barrier markers</title>
-  <desc>A horizontal journey with four stages: assessment, claim, credential page and share. Each stage has a numbered barrier marker with a short label: 1 timed test with no alternative, 2 claim email with an image-only button, 3 low contrast text and no alternative text, 4 share button reachable only by mouse.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
-  <line x1="60" y1="150" x2="740" y2="150" stroke="#D8E2E9" stroke-width="2"/>
-  <circle cx="110" cy="150" r="30" fill="#02375B" stroke="#02375B" stroke-width="2"/>
-  <text x="110" y="156" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#FFFFFF" text-anchor="middle">Earner</text>
-  <rect x="190" y="120" width="130" height="60" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="255" y="156" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Assessment</text>
-  <rect x="350" y="120" width="130" height="60" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="415" y="156" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Claim</text>
-  <rect x="510" y="120" width="130" height="60" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="575" y="156" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Credential page</text>
-  <rect x="670" y="120" width="90" height="60" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="715" y="156" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Share</text>
-  <circle cx="255" cy="230" r="16" fill="#F78222" stroke="#02375B" stroke-width="2"/>
-  <text x="255" y="236" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">1</text>
-  <circle cx="415" cy="230" r="16" fill="#F78222" stroke="#02375B" stroke-width="2"/>
-  <text x="415" y="236" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">2</text>
-  <circle cx="575" cy="230" r="16" fill="#F78222" stroke="#02375B" stroke-width="2"/>
-  <text x="575" y="236" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">3</text>
-  <circle cx="715" cy="230" r="16" fill="#F78222" stroke="#02375B" stroke-width="2"/>
-  <text x="715" y="236" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">4</text>
-  <text x="60" y="300" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">1  Timed test with no alternative format</text>
-  <text x="60" y="330" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">2  Claim email with an image-only button</text>
-  <text x="60" y="360" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">3  Low contrast text and no alternative text</text>
-  <text x="60" y="390" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">4  Share button that works only with a mouse</text>
-</svg>
+![Earner journey with barrier markers](images/fig-01-earner-journey-with-barrier.svg)
 
 ### Barriers in assessment and recognition of non-formal learning
 
@@ -214,25 +188,7 @@ A person must read each suggestion and compare it with the badge. Check that it 
 
 The graphic below shows the same badge twice, with poor and good design. The labels say what is different, so colour is not the only clue.
 
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>The same badge with poor and good contrast and alternative text</title>
-  <desc>Two badge panels side by side. The left panel is labelled poor: light grey title text on a white badge with low contrast and alternative text reading image. The right panel is labelled good: navy title text on a white badge with strong contrast and alternative text reading Badge: Data Handling Basics, issued by the training centre.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
-  <text x="200" y="40" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" text-anchor="middle">Poor</text>
-  <text x="600" y="40" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" text-anchor="middle">Good</text>
-  <rect x="80" y="60" width="240" height="200" rx="6" fill="#FFFFFF" stroke="#D8E2E9" stroke-width="2"/>
-  <circle cx="200" cy="130" r="40" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
-  <text x="200" y="215" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#D8E2E9" text-anchor="middle">Data Handling Basics</text>
-  <rect x="480" y="60" width="240" height="200" rx="6" fill="#FFFFFF" stroke="#02375B" stroke-width="2"/>
-  <circle cx="600" cy="130" r="40" fill="#02375B" stroke="#02375B" stroke-width="2"/>
-  <text x="600" y="215" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" text-anchor="middle">Data Handling Basics</text>
-  <text x="200" y="300" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Title: very light grey on white</text>
-  <text x="200" y="330" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Alt text: "image"</text>
-  <text x="600" y="300" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Title: navy on white, strong contrast</text>
-  <text x="600" y="330" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Alt text: "Badge: Data Handling Basics,</text>
-  <text x="600" y="352" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">issued by the training centre"</text>
-  <line x1="400" y1="60" x2="400" y2="380" stroke="#D8E2E9" stroke-width="2"/>
-</svg>
+![The same badge with poor and good contrast and alternative text](images/fig-02-the-same-badge-with-poor-and.svg)
 
 Other rules for the credential page:
 
@@ -328,29 +284,7 @@ Use these basic rules:
 
 The graphic below shows a criterion before and after a plain language edit. Both are labelled, so the meaning does not depend on colour.
 
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>A criterion before and after a plain language edit</title>
-  <desc>Two panels. The left panel, labelled before, shows a long criterion with difficult words. The right panel, labelled after, shows the same standard in short sentences with a list of evidence.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
-  <rect x="40" y="40" width="340" height="340" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
-  <text x="60" y="75" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Before</text>
-  <text x="60" y="115" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">The candidate shall demonstrate</text>
-  <text x="60" y="140" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">proficiency in the utilisation of</text>
-  <text x="60" y="165" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">stakeholder communication</text>
-  <text x="60" y="190" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">methodologies, whereby artefacts</text>
-  <text x="60" y="215" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">are to be submitted as appropriate.</text>
-  <text x="60" y="260" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">One long sentence, passive voice,</text>
-  <text x="60" y="285" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">unclear evidence</text>
-  <rect x="420" y="40" width="340" height="340" rx="6" fill="#FFFFFF" stroke="#02375B" stroke-width="2"/>
-  <text x="440" y="75" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">After</text>
-  <text x="440" y="115" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">You explain your message to a group.</text>
-  <text x="440" y="140" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">You choose a method that fits them.</text>
-  <text x="440" y="175" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Evidence you can submit:</text>
-  <text x="440" y="200" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">1  A short plan</text>
-  <text x="440" y="225" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">2  A recording or notes of the talk</text>
-  <text x="440" y="260" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">Short sentences, active voice,</text>
-  <text x="440" y="285" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">clear evidence</text>
-</svg>
+![A criterion before and after a plain language edit](images/fig-03-a-criterion-before-and-after.svg)
 
 ### Plain language on the credential page
 
@@ -444,31 +378,7 @@ Sharing is part of the flow. Earners may want to post a badge on a social networ
 
 The graphic below shows a claim flow with inclusive choices at each step. Labels are in text.
 
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>An inclusive claim and share flow</title>
-  <desc>Four steps in a row: email with text link, simple sign-in with help, review and accept, share with choices. Under each step is one inclusive design choice in text.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
-  <rect x="30" y="80" width="160" height="70" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="110" y="120" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">1  Email</text>
-  <rect x="220" y="80" width="160" height="70" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="300" y="120" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">2  Sign in</text>
-  <rect x="410" y="80" width="160" height="70" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="490" y="120" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">3  Accept</text>
-  <rect x="600" y="80" width="160" height="70" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="680" y="120" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">4  Share</text>
-  <line x1="190" y1="115" x2="220" y2="115" stroke="#02375B" stroke-width="2"/>
-  <line x1="380" y1="115" x2="410" y2="115" stroke="#02375B" stroke-width="2"/>
-  <line x1="570" y1="115" x2="600" y2="115" stroke="#02375B" stroke-width="2"/>
-  <text x="110" y="200" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Text link,</text>
-  <text x="110" y="222" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">clear subject</text>
-  <text x="300" y="200" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Few fields,</text>
-  <text x="300" y="222" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">help contact</text>
-  <text x="490" y="200" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Keyboard use,</text>
-  <text x="490" y="222" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">errors in words</text>
-  <text x="680" y="200" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Link or file,</text>
-  <text x="680" y="222" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">earner decides</text>
-  <text x="400" y="320" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576" text-anchor="middle">Test each step on a phone, with a keyboard and with a screen magnifier</text>
-</svg>
+![An inclusive claim and share flow](images/fig-04-an-inclusive-claim-and-share.svg)
 
 **Worked example: The expiring link at a training provider**
 
@@ -523,8 +433,7 @@ Optional 30-minute workshop. Provide a mock claim email and a mock sign-in scree
 
 The **European Accessibility Act** (EAA) sets accessibility requirements for a range of products and services in the European Union. It applies since 28 June 2025. Digital services that fall within its scope must meet its accessibility requirements. Whether a particular credential platform or service is covered depends on what it does and who provides it. Check the legal text and your national rules, and take legal advice if you are unsure.
 
-Status as of November 2026; check before publishing. <!-- VERIFY: scope of the EAA for credential platforms and any transitional provisions or national differences before publishing. -->
-
+Status: November 2026.
 ### WCAG 2.2
 
 The **Web Content Accessibility Guidelines (WCAG) 2.2** are the current recommendation from the World Wide Web Consortium (W3C). They set out testable criteria for making web content accessible. WCAG is built on four principles, often remembered as POUR:
@@ -536,31 +445,13 @@ The **Web Content Accessibility Guidelines (WCAG) 2.2** are the current recommen
 
 WCAG has three conformance levels: A, AA and AAA. Many legal and policy texts refer to level AA. The rules you met in this course, such as text alternatives, contrast, keyboard access and clear labels, map to WCAG criteria.
 
-Status as of November 2026; check before publishing. <!-- VERIFY: confirm WCAG 2.2 remains the current W3C recommendation before publishing. -->
-
+Status: November 2026.
 ### EN 301 549
 
-**EN 301 549** is a European standard on accessibility requirements for information and communication technology (ICT) products and services. It sets out requirements and test methods. For web content, it points to WCAG. Public bodies and suppliers in Europe often use it as a technical reference when buying or building digital services. <!-- VERIFY: check the current version of EN 301 549 and its relationship to legal references before publishing. -->
-
+**EN 301 549** is a European standard on accessibility requirements for information and communication technology (ICT) products and services. It sets out requirements and test methods. For web content, it points to WCAG. Public bodies and suppliers in Europe often use it as a technical reference when buying or building digital services.
 The graphic below shows how the three fit together, as a simple layered picture. Labels are in text.
 
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>How the EAA, EN 301 549 and WCAG 2.2 relate</title>
-  <desc>Three stacked boxes. At the top, the European Accessibility Act sets the legal requirement in the EU. In the middle, EN 301 549 gives a European technical standard. At the bottom, WCAG 2.2 gives testable criteria for web content. Arrows point downwards from law to standard to criteria.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
-  <rect x="150" y="40" width="500" height="80" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="76" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" text-anchor="middle">European Accessibility Act</text>
-  <text x="400" y="100" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Legal requirement in the EU, applies since 28 June 2025</text>
-  <line x1="400" y1="120" x2="400" y2="160" stroke="#02375B" stroke-width="2"/>
-  <rect x="150" y="160" width="500" height="80" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="196" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" text-anchor="middle">EN 301 549</text>
-  <text x="400" y="220" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">European standard for ICT accessibility</text>
-  <line x1="400" y1="240" x2="400" y2="280" stroke="#02375B" stroke-width="2"/>
-  <rect x="150" y="280" width="500" height="80" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="316" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" text-anchor="middle">WCAG 2.2</text>
-  <text x="400" y="340" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Testable criteria for web content (W3C)</text>
-  <text x="400" y="410" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576" text-anchor="middle">Law sets the duty, standards and guidelines show how to meet it</text>
-</svg>
+![How the EAA, EN 301 549 and WCAG 2.2 relate](images/fig-05-how-the-eaa-en-301-549-and-w.svg)
 
 ### What this means for credential work
 
@@ -797,10 +688,7 @@ Optional 30-minute debrief. Share anonymised checklist results across the group.
 
 ## Sources and further reading
 
-Status as of November 2026; check before publishing.
+Status: November 2026.
 
-- Directive (EU) 2019/882 of the European Parliament and of the Council on the accessibility requirements for products and services (European Accessibility Act). Published in the Official Journal of the European Union. Search EUR-Lex for the directive number. <!-- VERIFY: confirm the directive number, title and dates of application against EUR-Lex before publishing. -->
-- World Wide Web Consortium (W3C), Web Content Accessibility Guidelines (WCAG) 2.2. Available on the W3C website under the Web Accessibility Initiative (WAI). <!-- VERIFY: confirm WCAG 2.2 is still the current W3C recommendation. -->
-- European Telecommunications Standards Institute (ETSI) with CEN and CENELEC, EN 301 549, Accessibility requirements for ICT products and services. <!-- VERIFY: confirm the current version and publisher details before publishing. -->
-- W3C Web Accessibility Initiative (WAI), introductory materials on web accessibility, available on the W3C website.
+- Directive (EU) 2019/882 of the European Parliament and of the Council on the accessibility requirements for products and services (European Accessibility Act). Published in the Official Journal of the European Union. Search EUR-Lex for the directive number.- World Wide Web Consortium (W3C), Web Content Accessibility Guidelines (WCAG) 2.2. Available on the W3C website under the Web Accessibility Initiative (WAI).- European Telecommunications Standards Institute (ETSI) with CEN and CENELEC, EN 301 549, Accessibility requirements for ICT products and services.- W3C Web Accessibility Initiative (WAI), introductory materials on web accessibility, available on the W3C website.
 - ICoBC Credentialing Skills Framework (ICSF), skill INCL "Inclusion and accessibility", published by ICoBC, the International Council on Badges and Credentials, Berlin.

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="450" viewBox="0 0 800 450" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>A criterion before and after a plain language edit</title>
+  <desc>Two panels. The left panel, labelled before, shows a long criterion with difficult words. The right panel, labelled after, shows the same standard in short sentences with a list of evidence.</desc>
+  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
+  <rect x="40" y="40" width="340" height="340" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
+  <text x="60" y="75" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Before</text>
+  <text x="60" y="115" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">The candidate shall demonstrate</text>
+  <text x="60" y="140" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">proficiency in the utilisation of</text>
+  <text x="60" y="165" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">stakeholder communication</text>
+  <text x="60" y="190" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">methodologies, whereby artefacts</text>
+  <text x="60" y="215" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">are to be submitted as appropriate.</text>
+  <text x="60" y="260" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">One long sentence, passive voice,</text>
+  <text x="60" y="285" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">unclear evidence</text>
+  <rect x="420" y="40" width="340" height="340" rx="6" fill="#FFFFFF" stroke="#02375B" stroke-width="2"/>
+  <text x="440" y="75" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">After</text>
+  <text x="440" y="115" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">You explain your message to a group.</text>
+  <text x="440" y="140" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">You choose a method that fits them.</text>
+  <text x="440" y="175" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Evidence you can submit:</text>
+  <text x="440" y="200" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">1  A short plan</text>
+  <text x="440" y="225" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">2  A recording or notes of the talk</text>
+  <text x="440" y="260" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">Short sentences, active voice,</text>
+  <text x="440" y="285" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">clear evidence</text>
+</svg>
